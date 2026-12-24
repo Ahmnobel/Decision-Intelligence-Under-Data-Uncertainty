@@ -19,7 +19,7 @@ An exploratory business informatics study examining how revisions to official st
 |---|---|
 | Research Paper | [View PDF](./Majumder-2026-Australian-Dwelling-Price-Revisions.pdf) |
 | Replication Package | [Download ZIP](./Majumder-2026-Australian-Dwelling-Price-Revisions-Replication.zip) |
-| Interactive Dashboard | [Explore Dashboard](https://ahmnobel.github.io/SecondReading-Decision-Intelligence/) |
+| Interactive Dashboard | [Explore Dashboard](https://ahmnobel.github.io/Decision-Intelligence-Under-Data-Uncertainty/) |
 
 ## Key Research Findings
 
