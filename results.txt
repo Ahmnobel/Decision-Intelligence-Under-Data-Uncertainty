@@ -1,0 +1,22 @@
+Eight jurisdictions: 34/128 (26.6%)
+NSW: 5/16 (31.2%)
+VIC: 7/16 (43.8%)
+QLD: 1/16 (6.2%)
+SA: 2/16 (12.5%)
+WA: 1/16 (6.2%)
+TAS: 7/16 (43.8%)
+NT: 6/16 (37.5%)
+ACT: 5/16 (31.2%)
+AUSTRALIA: 4/16 (25.0%)
+Median absolute growth revision (pp): 1.299
+Exact zero changes (either release): 0
+Absolute initial change > 0%: 34/128 (26.6%)
+Absolute initial change > 0.25%: 28/117 (23.9%)
+Absolute initial change > 0.5%: 23/105 (21.9%)
+Absolute initial change > 1%: 15/79 (19.0%)
+Absolute initial change > 1.5%: 9/61 (14.8%)
+Absolute initial change > 2%: 7/56 (12.5%)
+Absolute initial change > 3%: 2/40 (5.0%)
+Omit one quarter: 24.2% to 28.3%
+Omit one region: 24.1% to 29.5%
+Quarters with local reversal and unchanged national direction: 9
