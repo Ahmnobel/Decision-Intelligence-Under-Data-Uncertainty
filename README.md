@@ -20,6 +20,37 @@ An exploratory business informatics study examining how revisions to official st
 | Research Paper | [View PDF](./Majumder-2026-Australian-Dwelling-Price-Revisions.pdf) |
 | Replication Package | [Download ZIP](./Majumder-2026-Australian-Dwelling-Price-Revisions-Replication.zip) |
 | Interactive Dashboard | [Explore Dashboard](https://ahmnobel.github.io/Decision-Intelligence-Under-Data-Uncertainty/) |
+## Proposed Doctoral Research
+
+### When Should an Analyst Wait?
+
+*Testing whether revision histories improve decisions on Australian housing dashboards.*
+
+Building on the exploratory findings of this project, I propose a doctoral research study investigating how the presentation of statistical uncertainty influences human judgement and decision-making.
+
+### Proposed Research Questions
+
+- Does displaying historical revisions improve decision quality?
+- How does uncertainty visualisation influence human judgement?
+- Can decision-support systems balance the risks of premature decisions against the costs of waiting?
+
+### Proposed Methodology
+
+- Randomised controlled dashboard experiment
+- Comparative evaluation of three dashboard designs
+- Behavioural decision-making analysis
+- Statistical evaluation of decision quality
+- Reproducible computational research
+
+**Research stage:** Proposed study, open to academic feedback and methodological refinement.
+
+[Read the Two-Page Research Concept (PDF)](./Majumder-Research-Concept.pdf)
+
+### Academic Collaboration
+
+I welcome academic feedback, research collaboration and prospective doctoral supervision opportunities in information systems, decision analytics and human-centred business intelligence.
+
+[Academic Portfolio](https://ahmnobel.github.io/) · [LinkedIn](https://www.linkedin.com/in/ahmed-nobel) · [Email](mailto:ahmednobel66@gmail.com)
 
 ## Key Research Findings
 
