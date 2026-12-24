@@ -1,6 +1,37 @@
 # Second Reading | Do Australian housing signals survive revision?
 
-An exploratory business informatics study of how changing official estimates affect the direction shown in a decision dashboard. The interactive explorer opens locally in **index.html**. The two-page **SecondReading.pdf** gives the pilot findings and a doctoral research design.
+An exploratory business informatics study examining how revisions to official statistics affect the reliability of decision-support dashboards.
+
+## Research Paper & Supporting Materials
+
+### When Australian Dwelling Price Changes Reverse
+
+*A comparison of consecutive ABS releases across eight states and territories*
+
+**Author:** Ahmed Hossain Majumder  
+**Year:** 2026  
+**Status:** Exploratory working paper, not peer-reviewed  
+**Research areas:** Business Informatics, Decision Support and Data Quality
+
+| Research Resources | Access |
+|---|---|
+| Research Paper | [View PDF](./Majumder-2026-Australian-Dwelling-Price-Revisions.pdf) |
+| Replication Package | [Download ZIP](./Majumder-2026-Australian-Dwelling-Price-Revisions-Replication.zip) |
+| Interactive Dashboard | [Explore Dashboard](https://ahmnobel.github.io/SecondReading-Decision-Intelligence/) |
+
+## Key Research Findings
+
+- 17 Australian Bureau of Statistics releases analysed.
+- 128 state and territory comparisons.
+- 34 directional reversals (26.6%).
+- 12 of 34 reversals missed when updating only the latest price.
+
+## Research Motivation
+
+Can decision-makers trust a dashboard when the underlying official statistics are revised?
+
+This project investigates how statistical revisions influence the interpretation of economic indicators and the reliability of business intelligence systems.
+
 
 ## Why archive every release?
 
