@@ -1,4 +1,6 @@
-# Second Reading | Do Australian housing signals survive revision?
+# Decision Intelligence Under Data Uncertainty
+
+### An Empirical Analysis of Australian Dwelling Price Revisions
 
 An exploratory business informatics study examining how revisions to official statistics affect the reliability of decision-support dashboards.
 
